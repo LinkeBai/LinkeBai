@@ -29,7 +29,27 @@ As a core member of a provincial undergraduate research team, I refined the jump
 </td>
 <td valign="top" width="50%">
 
+#### ⚽ Robot Soccer Projects
+
+**[FIRA 13取7](https://github.com/LinkeBai/LinkeBai/blob/main/FIRA13.md)** · Standard Platform
+
+The robot uses camera feedback to adjust its speed before turns and correct its path through each arc.
+
+**[FIRA 5v5](https://github.com/LinkeBai/LinkeBai/blob/main/FIRA5v5.md)** · Semi-autonomous
+
+OpenCV tracks the field while a C++ strategy engine coordinates the team in simulation and on hardware.
+
+</td></tr>
+<tr><td valign="top" width="50%">
+
 #### 🏆 Competition Highlights
+
+**China Robot Competition & RoboCup China** · <code>2026</code>
+
+🥇 **Champion · First Prize** — FIRA Standard Platform (13取7) · 河海衡矩队
+
+🥉 **Third Prize** — FIRA Semi-autonomous 5v5 · 河海溯澜队
+
 
 **Global Campus AI Algorithm Competition** · <code>2025</code>
 
@@ -38,6 +58,8 @@ Our team won **second prize at the national finals** and first prize in Jiangsu 
 **Line-following Robot** · <code>First prize</code>
 
 College of Mechanical and Electrical Engineering, Hohai University · 13th Science and Technology Festival
+
+</td><td valign="top" width="50%">
 
 #### 🌱 Campus Leadership
 

@@ -2,7 +2,14 @@
 
 [← Back to profile](https://github.com/LinkeBai)
 
-## Competitions
+## 2026 中国机器人大赛暨 RoboCup 机器人世界杯中国赛（中国机器人大赛赛区）
+
+| FIRA 小型组赛项 | 队伍 | 成绩 |
+| --- | --- | --- |
+| [标准平台 · 13取7](https://github.com/LinkeBai/LinkeBai/blob/main/FIRA13.md) | 河海衡矩队 | **一等奖（冠军）** |
+| [半自主 5vs5](https://github.com/LinkeBai/LinkeBai/blob/main/FIRA5v5.md) | 河海溯澜队 | **三等奖** |
+
+## Other competitions
 
 | Year | Event | Result |
 | --- | --- | --- |
