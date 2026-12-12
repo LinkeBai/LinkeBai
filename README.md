@@ -31,11 +31,11 @@ As a core member of a provincial undergraduate research team, I refined the jump
 
 #### ⚽ Robot Soccer Projects
 
-**[FIRA 13取7](https://github.com/LinkeBai/LinkeBai/blob/main/FIRA13.md)** · Standard Platform
+**[FIRA 13取7](https://github.com/LinkeBai/FIRA13-7)** · Standard Platform
 
 The robot uses camera feedback to adjust its speed before turns and correct its path through each arc.
 
-**[FIRA 5v5](https://github.com/LinkeBai/LinkeBai/blob/main/FIRA5v5.md)** · Semi-autonomous
+**[FIRA 5v5](https://github.com/LinkeBai/FIRA5v5)** · Semi-autonomous
 
 OpenCV tracks the field while a C++ strategy engine coordinates the team in simulation and on hardware.
 
