@@ -6,8 +6,8 @@
 
 | FIRA 小型组赛项 | 队伍 | 成绩 |
 | --- | --- | --- |
-| [标准平台 · 13取7](https://github.com/LinkeBai/LinkeBai/blob/main/FIRA13.md) | 河海衡矩队 | **一等奖（冠军）** |
-| [半自主 5vs5](https://github.com/LinkeBai/LinkeBai/blob/main/FIRA5v5.md) | 河海溯澜队 | **三等奖** |
+| [标准平台 · 13取7](https://github.com/LinkeBai/FIRA13-7) | 河海衡矩队 | **一等奖（冠军）** |
+| [半自主 5vs5](https://github.com/LinkeBai/FIRA5v5) | 河海溯澜队 | **三等奖** |
 
 ## Other competitions
 
